@@ -2,6 +2,10 @@
 
 直播弹幕桌面覆盖层 — 将 B站/斗鱼直播弹幕实时显示在屏幕任意位置。
 
+## 下载
+
+**[👉 点击下载最新版本](https://github.com/sssszcw-png/DanOverlay/releases/latest)** — 解压即用，无需安装 Python
+
 ## 功能特性
 
 - **多平台支持** — B站、斗鱼直播弹幕实时获取
